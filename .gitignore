@@ -22,3 +22,5 @@ reports/
 # Logs and local files
 *.log
 .DS_Store
+naukri_profile/
+/__pycache__/
