@@ -1,0 +1,15 @@
+{
+  "python.defaultInterpreterPath": "/home/ashish/venvs/test/bin/python",
+  "files.exclude": {
+    "**/.env": true,
+    "**/.env.*": true,
+    "**/.env.example": false
+  },
+  "search.exclude": {
+    "**/.env": true,
+    "**/.env.*": true,
+    "**/.env.example": false
+  },
+  "python.analysis.extraPaths": [
+    "/home/ashish/venvs/test/lib/python3.13/site-packages"]
+}
